@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ab-2-z.store/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://ab-2-z.store/shop</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://ab-2-z.store/categories</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ab-2-z.store/deals</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ab-2-z.store/about</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://ab-2-z.store/contact</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ab-2-z.store/faq</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://ab-2-z.store/blog</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ab-2-z.store/blog/choosing-commercial-pizza-oven</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ab-2-z.store/blog/deep-freezer-buying-tips</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ab-2-z.store/privacy</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://ab-2-z.store/terms</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://ab-2-z.store/shipping-policy</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://ab-2-z.store/refund-policy</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://ab-2-z.store/category/commercial-pizza-ovens</loc><priority>0.7</priority></url>
+  <url><loc>https://ab-2-z.store/category/dough-machines</loc><priority>0.7</priority></url>
+  <url><loc>https://ab-2-z.store/category/freezers</loc><priority>0.7</priority></url>
+  <url><loc>https://ab-2-z.store/category/small-appliances</loc><priority>0.7</priority></url>
+  <url><loc>https://ab-2-z.store/category/home-decorations</loc><priority>0.7</priority></url>
+</urlset>

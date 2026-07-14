@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap');
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Source Serif 4', Georgia, serif;
+  --color-ink: #14181d;
+  --color-ink-soft: #2a323c;
+  --color-sand: #f3efe8;
+  --color-copper: #b8652f;
+  --color-copper-dark: #8f4a1f;
+  --color-steel: #5c6b7a;
+  --color-mist: #e8eef3;
+  --color-success: #1f7a4d;
+  --color-danger: #b42318;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-sand text-ink font-sans antialiased;
+    background-image:
+      radial-gradient(ellipse 120% 80% at 10% -20%, rgba(184, 101, 47, 0.08), transparent 50%),
+      radial-gradient(ellipse 80% 60% at 100% 0%, rgba(92, 107, 122, 0.1), transparent 45%);
+    min-height: 100vh;
+  }
+
+  .dark body,
+  .dark {
+    color-scheme: dark;
+  }
+
+  .dark body {
+    @apply bg-ink text-sand;
+    background-image:
+      radial-gradient(ellipse 100% 70% at 0% 0%, rgba(184, 101, 47, 0.15), transparent 50%),
+      radial-gradient(ellipse 80% 50% at 100% 10%, rgba(92, 107, 122, 0.2), transparent 40%);
+  }
+
+  ::selection {
+    background: rgba(184, 101, 47, 0.35);
+  }
+}
+
+@layer components {
+  .container-store {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-copper px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-copper-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-copper disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-ink/15 bg-white/70 px-5 py-2.5 text-sm font-semibold text-ink transition hover:border-copper hover:text-copper dark:border-sand/20 dark:bg-ink-soft dark:text-sand dark:hover:border-copper;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-3 py-2 text-sm font-medium text-ink-soft transition hover:bg-ink/5 dark:text-sand dark:hover:bg-sand/10;
+  }
+
+  .input-field {
+    @apply w-full rounded-md border border-ink/15 bg-white/80 px-3 py-2.5 text-sm outline-none transition focus:border-copper focus:ring-2 focus:ring-copper/20 dark:border-sand/20 dark:bg-ink-soft dark:text-sand;
+  }
+
+  .section-title {
+    @apply font-display text-3xl font-semibold tracking-tight text-ink dark:text-sand sm:text-4xl;
+  }
+
+  .section-sub {
+    @apply mt-2 max-w-2xl text-steel dark:text-mist/80;
+  }
+
+  .card-interactive {
+    @apply overflow-hidden rounded-xl border border-ink/8 bg-white/80 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-sand/10 dark:bg-ink-soft/80;
+  }
+
+  .skeleton {
+    @apply animate-pulse rounded-md bg-ink/10 dark:bg-sand/10;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded px-2 py-0.5 text-xs font-semibold;
+  }
+}
+
+.page-enter {
+  animation: pageIn 0.35s ease both;
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.Toastify__toast {
+  font-family: var(--font-sans);
+}
+
+.sr-only:focus,
+.sr-only:focus-visible {
+  position: absolute;
+  width: auto;
+  height: auto;
+  padding: 0.5rem 0.75rem;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+  background: white;
+  color: #14181d;
+  z-index: 100;
+}
